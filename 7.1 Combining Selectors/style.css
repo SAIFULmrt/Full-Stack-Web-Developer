@@ -1,1 +1,28 @@
 /* Write your code here: */
+
+/* Combining CSS Selectors -> "Group" way */
+h1,
+h2 {
+    color: blueviolet;
+}
+
+/* Combining CSS Selectors -> "Child" way */
+.box>p {
+    color: firebrick;
+}
+
+/* Combining CSS Selectors -> "Descendant" way */
+.box li {
+    color: blue;
+}
+
+/* Combining CSS Selectors -> "Chaining" way */
+li.done {
+    color: seagreen;
+    ;
+}
+
+/* Combining Combinders -> combining multiple combinders here -> p.done -> Chaining and ul p.done -> Descendant  */
+ul p.done {
+    font-size: 0.5rem;
+}
