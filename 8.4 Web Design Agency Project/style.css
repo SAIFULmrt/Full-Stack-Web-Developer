@@ -1,0 +1,132 @@
+/* =======================
+   GLOBAL PAGE STYLING
+======================= */
+body {
+  font-family: "Poppins", sans-serif; /* Sets clean modern font for entire page */
+  margin: 50px 50px 0 50px; /* Top, Right, Bottom, Left spacing */
+  background-color: #faf9f6; /* Light off-white background */
+
+  display: flex; /* Enables flexbox layout */
+  flex-direction: column; /* Stacks elements vertically (top → bottom) */
+  min-height: 95vh; /* Makes page at least 95% of screen height */
+}
+
+
+/* =======================
+   MAIN CONTENT AREA
+======================= */
+.main {
+  flex: 1; 
+  /* Takes all remaining space
+     → pushes footer to bottom */
+}
+
+
+/* =======================
+   HEADING STYLE
+======================= */
+h1 {
+  font-size: 5rem; 
+  /* Very large heading (~80px) */
+}
+
+
+/* =======================
+   FOOTER STYLE
+======================= */
+footer {
+  text-align: right; /* Aligns text to the right */
+  color: midnightblue; /* Dark blue text color */
+}
+
+
+/* =======================
+   SPECIAL TEXT COLOR
+======================= */
+.creative {
+  color: #070858; 
+  /* Used to highlight specific words */
+}
+
+
+/* =======================
+   IMAGE STYLE INSIDE CARDS
+======================= */
+.tile-image {
+  height: 200px; /* Fixed image height */
+  float: left; /* Moves image to left */
+  margin-right: 50px; 
+  /* Space between image and text on right */
+}
+
+
+/* =======================
+   CARD LAYOUT (DESKTOP)
+======================= */
+.card {
+  width: 45%; 
+  /* Each card takes 45% width
+     → allows 2 cards side-by-side */
+}
+
+
+/* =======================
+   FLOAT POSITIONING
+======================= */
+.left {
+  float: left; 
+  /* Moves element to left */
+}
+
+.right {
+  float: right; 
+  /* Moves element to right */
+}
+
+
+/* =======================
+   RESPONSIVE DESIGN (MOBILE)
+   Applies when screen ≤ 680px
+======================= */
+@media (max-width: 680px) {
+
+  .logo {
+    width: 100%;
+    /* Logo becomes full width on small screens */
+  }
+
+  h1 {
+    font-size: 3.5rem; 
+    /* Smaller heading for mobile */
+    text-align: center; 
+    /* Center align for better look */
+  }
+
+  .card {
+    width: 100%; 
+    /* Cards take full width (stacked layout) */
+
+    display: block; 
+    /* Ensures each card starts on new line */
+
+    margin-bottom: 30px; 
+    /* Space between cards */
+
+    text-align: justify; 
+    /* Clean paragraph alignment */
+  }
+
+  .card img {
+    margin-bottom: 10px; 
+    /* Space below image */
+
+    width: 100%; 
+    /* Image fills full width */
+
+    display: inline; 
+    /* Keeps image inline (not strictly necessary) */
+
+    object-fit: cover; 
+    /* Prevents image distortion (may crop slightly) */
+  }
+}
